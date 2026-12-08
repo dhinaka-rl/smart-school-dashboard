@@ -295,3 +295,4 @@ export default function Overview({ users, loading, error, errorObj, retrying, on
   );
 }
 // Dashboard feature update
+// Dashboard component for displaying school overview
